@@ -29,7 +29,6 @@ def print_square2(size):
     for i in range(size):
         print("#" * size)
 
-
 def pyramid(n):
     for i in range(n):
         print("#" * (i+1))
